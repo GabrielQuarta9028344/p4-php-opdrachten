@@ -6,7 +6,7 @@ $dbname = "p3_app";
 
 try {
   $conn = new PDO("mysql:host=$servername;dbname=$dbname", $username, $password);
-  // set the PDO error mode to exception
+ 
   $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
   echo "Connected successfully";
 } catch(PDOException $e) {
@@ -14,7 +14,7 @@ try {
 }
 
 
-// ID uit URL halen
+
 $id = $_GET['id'] ?? null;
 
 if ($id) {
